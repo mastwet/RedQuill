@@ -1,0 +1,25 @@
+# IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Nuxt
+.nuxt/
+.output/
+dist/
+
+# Hyperf
+runtime/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local dependency checkouts and extension files
+/extern/hyperf/
+/redis_ext_files/
+/.openidea/
